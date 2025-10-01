@@ -1,0 +1,21 @@
+h1 {
+  text-align: center;
+}
+
+
+body {
+  text-align: center;
+    font-family: Arial;
+    line-height: 1.6;
+    background-color: orange;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #ffa500, #ff6600);
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+
